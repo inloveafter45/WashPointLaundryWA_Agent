@@ -1,0 +1,6 @@
+{
+  "name": "Wash Point Laundry",
+  "description": "Speak directly with Priya at Wash Point Laundry (Shop 16, Vijay Orovia, Kavesar, Waghbil Thane West 400615) for rates, New Year offers, order status, and doorstep pickups.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

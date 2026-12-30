@@ -1,0 +1,101 @@
+{
+  "orders": [
+    {
+      "id": "ord-1041",
+      "orderNumber": "WP-1041",
+      "customerName": "Ananya Deshmukh",
+      "phone": "9820411234",
+      "itemsSummary": "4 kg Wash & Fold, 2 Steam Iron kurtas",
+      "amountInr": 426,
+      "status": "Ready for Delivery",
+      "receivedDate": "2026-12-26",
+      "expectedDelivery": "2026-12-28",
+      "express": false,
+      "notes": "Call 15 mins before delivery at Hiranandani Estate."
+    },
+    {
+      "id": "ord-1042",
+      "orderNumber": "WP-1042",
+      "customerName": "Rohan Kulkarni",
+      "phone": "9867522890",
+      "itemsSummary": "2 Dry Clean Suits, 3 Dry Clean Shirts",
+      "amountInr": 1245,
+      "status": "Ironing",
+      "receivedDate": "2026-12-25",
+      "expectedDelivery": "2026-12-29",
+      "express": false,
+      "notes": "Check lapel button on navy blazer."
+    },
+    {
+      "id": "ord-1043",
+      "orderNumber": "WP-1043",
+      "customerName": "Meera Joshi",
+      "phone": "9920134567",
+      "itemsSummary": "2 pairs Shoe Cleaning",
+      "amountInr": 399,
+      "status": "In Washing",
+      "receivedDate": "2026-12-27",
+      "expectedDelivery": "2026-12-30",
+      "express": false,
+      "notes": "White canvas sneakers + grey running shoes."
+    },
+    {
+      "id": "ord-1044",
+      "orderNumber": "WP-1044",
+      "customerName": "Siddharth Nair",
+      "phone": "9819277455",
+      "itemsSummary": "6 kg Laundry By KG (Express)",
+      "amountInr": 891,
+      "status": "Out for Delivery",
+      "receivedDate": "2026-12-27",
+      "expectedDelivery": "2026-12-28",
+      "express": true,
+      "notes": "Waghbil, near Suraj Water Park."
+    },
+    {
+      "id": "ord-1045",
+      "orderNumber": "WP-1045",
+      "customerName": "Kavita Patil",
+      "phone": "9769044123",
+      "itemsSummary": "1 Paithani Saree Dry Clean, 2 Curtain Panels",
+      "amountInr": 1299,
+      "status": "Received",
+      "receivedDate": "2026-12-28",
+      "expectedDelivery": "2027-01-01",
+      "express": false,
+      "notes": "Confirmed quote with customer at pickup."
+    }
+  ],
+  "pickups": [
+    {
+      "id": "pk-6cd78582",
+      "bookingRef": "PK-712",
+      "customerName": "Sagar",
+      "phone": "8104989533",
+      "address": "Piramal Vaikunth, Balkum, Thane West",
+      "pickupDate": "Tomorrow",
+      "pickupTimeSlot": "9:30 AM",
+      "servicesSummary": "Clothes for steam ironing",
+      "offerApplied": "Flat 20% off first order",
+      "source": "voice_call",
+      "createdAt": "2026-12-28T12:51:30.113Z",
+      "status": "Scheduled"
+    },
+    {
+      "id": "pk-201",
+      "bookingRef": "PK-201",
+      "customerName": "Neha Sawant",
+      "phone": "9833188901",
+      "address": "B-804, Rodas Enclave, Hiranandani Estate, Thane West",
+      "pickupDate": "2026-12-28",
+      "pickupTimeSlot": "9:00 AM – 9:30 AM",
+      "servicesSummary": "Approx. 5 kg Wash & Fold + 1 Silk Saree Dry Clean",
+      "offerApplied": "Offer #3: Steam Ironing – 50 clothes/mo (₹1,299/mo)",
+      "source": "web_form",
+      "createdAt": "2026-12-28T03:45:00.000Z",
+      "status": "Scheduled"
+    }
+  ],
+  "leads": [],
+  "queries": []
+}
